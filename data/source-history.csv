@@ -261690,4 +261690,10 @@ date,item_id,item,source,category,unit,kind,observation_date,close,high,low
 2026-12-12,CAD=X,Canadian dollar / U.S. dollar,Yahoo Finance,Currencies,CAD per USD,currency,2026-12-12,1.4381999969482422,1.4381999969482422,1.4381999969482422
 2026-12-12,CHF=X,Swiss franc / U.S. dollar,Yahoo Finance,Currencies,CHF per USD,currency,2026-12-12,0.862500011920929,0.862500011920929,0.862500011920929
 2026-12-12,CNY=X,Chinese yuan / U.S. dollar,Yahoo Finance,Currencies,CNY per USD,currency,2026-12-12,6.676199913024902,6.676199913024902,6.66540002822876
+2026-12-12,GBPUSD=X,Pound / U.S. dollar,Yahoo Finance,Currencies,USD per GBP,currency,2026-12-12,1.2917894124984741,1.2917894124984741,1.2917894124984741
 2026-12-12,INR=X,Indian rupee / U.S. dollar,Yahoo Finance,Currencies,INR per USD,currency,2026-12-12,92.41999816894531,92.41999816894531,92.41999816894531
+2026-12-13,AUDUSD=X,Australian dollar / U.S. dollar,Yahoo Finance,Currencies,USD per AUD,currency,2026-12-13,0.6526136994361877,0.6526136994361877,0.6526136994361877
+2026-12-13,CAD=X,Canadian dollar / U.S. dollar,Yahoo Finance,Currencies,CAD per USD,currency,2026-12-13,1.4381999969482422,1.4381999969482422,1.4381999969482422
+2026-12-13,CHF=X,Swiss franc / U.S. dollar,Yahoo Finance,Currencies,CHF per USD,currency,2026-12-13,0.862500011920929,0.862500011920929,0.862500011920929
+2026-12-13,CNY=X,Chinese yuan / U.S. dollar,Yahoo Finance,Currencies,CNY per USD,currency,2026-12-13,6.676199913024902,6.676199913024902,6.66540002822876
+2026-12-13,INR=X,Indian rupee / U.S. dollar,Yahoo Finance,Currencies,INR per USD,currency,2026-12-13,92.41999816894531,92.41999816894531,92.41999816894531
