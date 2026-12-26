@@ -262038,7 +262038,7 @@ date,item_id,item,source,category,unit,kind,observation_date,close,high,low
 2026-12-24,CPER,Copper,Yahoo Finance,Commodities,USD,fund,2026-12-24,32.75,32.939998626708984,32.720001220703125
 2026-12-24,DBA,Agriculture basket,Yahoo Finance,Commodities,USD,fund,2026-12-24,25.790000915527344,25.860000610351562,25.719999313354492
 2026-12-24,DBC,Broad commodity basket,Yahoo Finance,Commodities,USD,fund,2026-12-24,28.299999237060547,28.399999618530273,28.270000457763672
-2026-12-24,DX-Y.NYB,U.S. dollar index,Yahoo Finance,Market gauges,index points,index,2026-12-24,106.06400299072266,106.35600280761719,105.9739990234375
+2026-12-24,DX-Y.NYB,U.S. dollar index,Yahoo Finance,Market gauges,index points,index,2026-12-24,106.05999755859375,106.36000061035156,105.97000122070312
 2026-12-24,EURUSD=X,Euro / U.S. dollar,Yahoo Finance,Currencies,USD per EUR,currency,2026-12-24,1.067463755607605,1.071926236152649,1.0673155784606934
 2026-12-24,EWJ,Japanese equities,Yahoo Finance,Equities,USD,fund,2026-12-24,89.87000274658203,89.95999908447266,89.55000305175781
 2026-12-24,GBPUSD=X,Pound / U.S. dollar,Yahoo Finance,Currencies,USD per GBP,currency,2026-12-24,1.275022268295288,1.2822813987731934,1.2749735116958618
@@ -262062,8 +262062,8 @@ date,item_id,item,source,category,unit,kind,observation_date,close,high,low
 2026-12-24,WEAT,Wheat,Yahoo Finance,Commodities,USD,fund,2026-12-24,20.190000534057617,20.260000228881836,20.149999618530273
 2026-12-24,^FVX,U.S. 5-year Treasury yield,Yahoo Finance,Rates,%,yield,2026-12-24,4.861999988555908,4.873000144958496,4.85699987411499
 2026-12-24,^IRX,U.S. 13-week Treasury yield,Yahoo Finance,Rates,%,yield,2026-12-24,4.329999923706055,4.335000038146973,4.327000141143799
-2026-12-24,^MOVE,U.S. Treasury volatility (MOVE),Yahoo Finance,Market gauges,index points,index,2026-12-24,82.73310089111328,84.76689910888672,82.71299743652344
-2026-12-24,^TNX,U.S. 10-year Treasury yield,Yahoo Finance,Rates,%,yield,2026-12-24,5.0279998779296875,5.0360002517700195,5.01800012588501
+2026-12-24,^MOVE,U.S. Treasury volatility (MOVE),Yahoo Finance,Market gauges,index points,index,2026-12-24,82.7300033569336,84.7699966430664,82.70999908447266
+2026-12-24,^TNX,U.S. 10-year Treasury yield,Yahoo Finance,Rates,%,yield,2026-12-24,5.0279998779296875,5.035999774932861,5.01800012588501
 2026-12-24,^TYX,U.S. 30-year Treasury yield,Yahoo Finance,Rates,%,yield,2026-12-24,5.432000160217285,5.439000129699707,5.418000221252441
 2026-12-24,^VIX,U.S. equity volatility (VIX),Yahoo Finance,Market gauges,index points,index,2026-12-24,14.819999694824219,15.6899995803833,14.6899995803833
 2026-12-25,AUDUSD=X,Australian dollar / U.S. dollar,Yahoo Finance,Currencies,USD per AUD,currency,2026-12-25,0.6518904566764832,0.6523157358169556,0.6516780853271484
@@ -262076,3 +262076,5 @@ date,item_id,item,source,category,unit,kind,observation_date,close,high,low
 2026-12-25,INR=X,Indian rupee / U.S. dollar,Yahoo Finance,Currencies,INR per USD,currency,2026-12-25,92.8270034790039,92.8270034790039,92.8270034790039
 2026-12-25,JPY=X,Japanese yen / U.S. dollar,Yahoo Finance,Currencies,JPY per USD,currency,2026-12-25,161.8679962158203,161.9810028076172,161.8300018310547
 2026-12-25,MXN=X,Mexican peso / U.S. dollar,Yahoo Finance,Currencies,MXN per USD,currency,2026-12-25,19.81599998474121,19.824159622192383,19.81599998474121
+2026-12-26,AUDUSD=X,Australian dollar / U.S. dollar,Yahoo Finance,Currencies,USD per AUD,currency,2026-12-26,0.6525711417198181,0.6525711417198181,0.6516780853271484
+2026-12-26,CAD=X,Canadian dollar / U.S. dollar,Yahoo Finance,Currencies,CAD per USD,currency,2026-12-26,1.4341000318527222,1.4348000288009644,1.4321999549865723
