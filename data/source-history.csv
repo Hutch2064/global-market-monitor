@@ -262076,5 +262076,10 @@ date,item_id,item,source,category,unit,kind,observation_date,close,high,low
 2026-12-25,INR=X,Indian rupee / U.S. dollar,Yahoo Finance,Currencies,INR per USD,currency,2026-12-25,92.8270034790039,92.8270034790039,92.8270034790039
 2026-12-25,JPY=X,Japanese yen / U.S. dollar,Yahoo Finance,Currencies,JPY per USD,currency,2026-12-25,161.8679962158203,161.9810028076172,161.8300018310547
 2026-12-25,MXN=X,Mexican peso / U.S. dollar,Yahoo Finance,Currencies,MXN per USD,currency,2026-12-25,19.81599998474121,19.824159622192383,19.81599998474121
-2026-12-26,AUDUSD=X,Australian dollar / U.S. dollar,Yahoo Finance,Currencies,USD per AUD,currency,2026-12-26,0.6525711417198181,0.6525711417198181,0.6516780853271484
-2026-12-26,CAD=X,Canadian dollar / U.S. dollar,Yahoo Finance,Currencies,CAD per USD,currency,2026-12-26,1.4341000318527222,1.4348000288009644,1.4321999549865723
+2026-12-26,AUDUSD=X,Australian dollar / U.S. dollar,Yahoo Finance,Currencies,USD per AUD,currency,2026-12-26,0.6525711417198181,0.6525711417198181,0.6525711417198181
+2026-12-26,BRL=X,Brazilian real / U.S. dollar,Yahoo Finance,Currencies,BRL per USD,currency,2026-12-26,5.643599987030029,5.64870023727417,5.643599987030029
+2026-12-26,CAD=X,Canadian dollar / U.S. dollar,Yahoo Finance,Currencies,CAD per USD,currency,2026-12-26,1.4341000318527222,1.4341000318527222,1.433899998664856
+2026-12-26,CNY=X,Chinese yuan / U.S. dollar,Yahoo Finance,Currencies,CNY per USD,currency,2026-12-26,6.671299934387207,6.680799961090088,6.671299934387207
+2026-12-26,GBPUSD=X,Pound / U.S. dollar,Yahoo Finance,Currencies,USD per GBP,currency,2026-12-26,1.2796396017074585,1.2796396017074585,1.2796396017074585
+2026-12-26,INR=X,Indian rupee / U.S. dollar,Yahoo Finance,Currencies,INR per USD,currency,2026-12-26,92.93000030517578,92.93000030517578,92.93000030517578
+2026-12-26,MXN=X,Mexican peso / U.S. dollar,Yahoo Finance,Currencies,MXN per USD,currency,2026-12-26,19.850000381469727,19.850000381469727,19.8439998626709
